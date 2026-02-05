@@ -1,16 +1,35 @@
-# React + Vite
+# myShop - Mini React E-commerce App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**myShop** is a simple e-commerce web application built with **React**. It allows users to browse products, view detailed information, and manage a shopping cart. This project is a great way to demonstrate React state management and component-based design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Browse a **list of products** with images, names, and prices  
+- View **product details** with description and image  
+- Add products to a **shopping cart**  
+- Increase or decrease item quantities in the cart  
+- Remove items from the cart  
+- View **total price** of the cart  
+- Cart images and product images have a consistent size for clarity  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** (Functional Components & Hooks)  
+- **useState** for state management  
+- **CSS** for styling  
+- Optional: **React Router** for multi-page navigation  
+
+---
+## Project Structure
+myShop/
+├─ public/
+│   └─ images/         # Product images
+├─ src/
+│   ├─ App.jsx         # Main component
+│   ├─ products.jsx    # Product list
+│   ├─ App.css         # Styles
+│   └─ components/     # Optional subcomponents
